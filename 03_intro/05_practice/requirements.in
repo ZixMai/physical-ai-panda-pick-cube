@@ -1,0 +1,12 @@
+torch==2.8.0
+jax==0.6.2
+mujoco==3.5.0
+mujoco-mjx==3.5.0
+playground==0.1.0
+rsl-rl-lib==6.1.0
+numpy==2.2.6
+brax==0.14.1
+flax==0.10.7
+tensorboard
+pytest
+imageio[ffmpeg]

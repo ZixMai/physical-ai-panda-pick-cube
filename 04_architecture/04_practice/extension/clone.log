@@ -1,0 +1,46 @@
+1000 joint MAE 0.03429977223277092 grip accuracy 0.9736999869346619
+2000 joint MAE 0.027533074840903282 grip accuracy 0.9800000190734863
+3000 joint MAE 0.022465767338871956 grip accuracy 0.9839000105857849
+4000 joint MAE 0.019182318821549416 grip accuracy 0.9846000075340271
+5000 joint MAE 0.016639066860079765 grip accuracy 0.9857000112533569
+6000 joint MAE 0.016051849350333214 grip accuracy 0.9868999719619751
+PROJECT/03_intro/05_practice/.venv/lib/python3.12/site-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+seed 100 box [ 0.770192   -0.15496492  0.03      ] target [ 0.88101834 -0.00178571  0.28728843]
+0 hand [0. 0. 0.] box [ 0.77  -0.155  0.03 ] gap 0.786 jaw 0.08 ctrl 0.04
+10 hand [ 0.721 -0.019  0.305] box [ 0.77  -0.155  0.03 ] gap 0.311 jaw 0.08 ctrl 0.04
+20 hand [ 0.754 -0.065  0.252] box [ 0.77  -0.155  0.03 ] gap 0.24 jaw 0.08 ctrl 0.04
+30 hand [ 0.779 -0.112  0.191] box [ 0.77  -0.155  0.03 ] gap 0.167 jaw 0.08 ctrl 0.04
+40 hand [ 0.779 -0.151  0.075] box [ 0.77  -0.155  0.03 ] gap 0.047 jaw 0.08 ctrl 0.04
+50 hand [ 0.776 -0.149  0.04 ] box [ 0.784 -0.148  0.048] gap 0.012 jaw 0.0399 ctrl 0.0
+60 hand [ 0.854 -0.079  0.197] box [ 0.862 -0.077  0.207] gap 0.012 jaw 0.0399 ctrl 0.0
+70 hand [ 0.879 -0.013  0.278] box [ 0.884 -0.012  0.285] gap 0.009 jaw 0.0399 ctrl 0.0
+80 hand [ 0.88  -0.004  0.283] box [ 0.885 -0.004  0.29 ] gap 0.008 jaw 0.0399 ctrl 0.0
+90 hand [ 0.88  -0.004  0.287] box [ 0.886 -0.004  0.293] gap 0.008 jaw 0.0399 ctrl 0.0
+100 hand [ 0.88  -0.003  0.288] box [ 0.886 -0.003  0.294] gap 0.008 jaw 0.0399 ctrl 0.0
+110 hand [ 0.88  -0.003  0.287] box [ 0.886 -0.003  0.293] gap 0.008 jaw 0.0399 ctrl 0.0
+120 hand [ 0.88  -0.003  0.288] box [ 0.886 -0.003  0.293] gap 0.008 jaw 0.0399 ctrl 0.0
+130 hand [ 0.88  -0.003  0.288] box [ 0.886 -0.003  0.293] gap 0.008 jaw 0.0399 ctrl 0.0
+140 hand [ 0.88  -0.003  0.288] box [ 0.886 -0.003  0.293] gap 0.008 jaw 0.0399 ctrl 0.0
+150 hand [ 0.88  -0.003  0.288] box [ 0.886 -0.003  0.293] gap 0.007 jaw 0.0399 ctrl 0.0
+{'seed': 100, 'steps': 150, 'reward': 1110.758, 'success': 1, 'grasp': 1, 'distance_m': 0.007232, 'peak_z': 0.293673, 'min_gap': 0.005565, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 101, 'steps': 150, 'reward': 905.167, 'success': 1, 'grasp': 1, 'distance_m': 0.004693, 'peak_z': 0.431424, 'min_gap': 0.004334, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039905}
+{'seed': 102, 'steps': 150, 'reward': 860.67, 'success': 1, 'grasp': 1, 'distance_m': 0.009771, 'peak_z': 0.365898, 'min_gap': 0.005444, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 103, 'steps': 150, 'reward': 1171.776, 'success': 1, 'grasp': 1, 'distance_m': 0.002869, 'peak_z': 0.311406, 'min_gap': 0.003274, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 104, 'steps': 150, 'reward': 933.162, 'success': 1, 'grasp': 1, 'distance_m': 0.014372, 'peak_z': 0.399508, 'min_gap': 0.003797, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 105, 'steps': 150, 'reward': 943.556, 'success': 1, 'grasp': 1, 'distance_m': 0.005276, 'peak_z': 0.325116, 'min_gap': 0.001882, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 106, 'steps': 150, 'reward': 1094.066, 'success': 1, 'grasp': 1, 'distance_m': 0.010319, 'peak_z': 0.288499, 'min_gap': 0.004725, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039905}
+{'seed': 107, 'steps': 150, 'reward': 1123.247, 'success': 1, 'grasp': 1, 'distance_m': 0.009465, 'peak_z': 0.306759, 'min_gap': 0.004433, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039905}
+{'seed': 108, 'steps': 150, 'reward': 1070.941, 'success': 1, 'grasp': 1, 'distance_m': 0.009225, 'peak_z': 0.356337, 'min_gap': 0.006004, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039905}
+{'seed': 109, 'steps': 150, 'reward': 1006.768, 'success': 1, 'grasp': 1, 'distance_m': 0.004199, 'peak_z': 0.26692, 'min_gap': 0.002342, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 110, 'steps': 150, 'reward': 1002.662, 'success': 1, 'grasp': 1, 'distance_m': 0.006568, 'peak_z': 0.246141, 'min_gap': 0.004023, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039905}
+{'seed': 111, 'steps': 150, 'reward': 990.185, 'success': 1, 'grasp': 1, 'distance_m': 0.009877, 'peak_z': 0.34561, 'min_gap': 0.004926, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 112, 'steps': 150, 'reward': 654.843, 'success': 1, 'grasp': 1, 'distance_m': 0.004793, 'peak_z': 0.359441, 'min_gap': 0.004295, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 113, 'steps': 150, 'reward': 1113.0, 'success': 1, 'grasp': 1, 'distance_m': 0.013644, 'peak_z': 0.262615, 'min_gap': 0.004896, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 114, 'steps': 150, 'reward': 1046.154, 'success': 1, 'grasp': 1, 'distance_m': 0.007194, 'peak_z': 0.429619, 'min_gap': 0.003836, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 115, 'steps': 150, 'reward': 1038.465, 'success': 1, 'grasp': 1, 'distance_m': 0.004134, 'peak_z': 0.307003, 'min_gap': 0.002177, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039905}
+{'seed': 116, 'steps': 150, 'reward': 994.039, 'success': 1, 'grasp': 1, 'distance_m': 0.007327, 'peak_z': 0.338785, 'min_gap': 0.005545, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039905}
+{'seed': 117, 'steps': 150, 'reward': 978.547, 'success': 1, 'grasp': 1, 'distance_m': 0.015251, 'peak_z': 0.43171, 'min_gap': 0.005443, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039903}
+{'seed': 118, 'steps': 150, 'reward': 875.277, 'success': 1, 'grasp': 1, 'distance_m': 0.013187, 'peak_z': 0.292668, 'min_gap': 0.006035, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 119, 'steps': 150, 'reward': 866.527, 'success': 1, 'grasp': 1, 'distance_m': 0.014379, 'peak_z': 0.427673, 'min_gap': 0.004145, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+clone_dev 20 {'steps': 150.0, 'reward': 988.9905, 'success': 1.0, 'grasp': 1.0, 'distance_m': 0.00869, 'peak_z': 0.33934, 'min_gap': 0.00436, 'reached': 1.0, 'lift_8cm': 1.0, 'closed': 1.0, 'final_width': 0.0399}
